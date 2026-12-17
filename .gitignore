@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pt
+*.npy
+*.zip
+*.safetensors
+data/
